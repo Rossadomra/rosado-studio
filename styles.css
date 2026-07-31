@@ -253,9 +253,19 @@ html[data-lang="es"] .lang-toggle span[data-lang="es"] { background: var(--accen
   opacity: 0; transform: translateY(8px); transition: opacity 0.4s, transform 0.4s; }
 .work-card:hover .work-view { opacity: 1; transform: none; }
 .work-info { padding: 1.4rem 1.6rem 1.7rem; }
+.work-info-top { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
 .work-info h3 { font-weight: 600; font-size: 1.35rem; letter-spacing: -0.02em; color: var(--ink); }
+.work-tag { flex-shrink: 0; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase;
+  padding: 0.24rem 0.6rem; border-radius: 980px; }
+.work-tag-client { color: #0a7d34; background: #e3f6e9; }
+.work-tag-project { color: var(--ink-mute); background: var(--bg-alt); }
 .work-loc { color: var(--accent); font-size: 0.85rem; font-weight: 500; margin: 0.25rem 0 0.7rem; }
 .work-desc { color: var(--ink-mute); font-size: 0.96rem; }
+.work-live { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 1rem;
+  font-size: 0.92rem; font-weight: 500; color: var(--accent); transition: gap 0.25s var(--ease-out); }
+.work-live svg { transition: transform 0.25s var(--ease-out); }
+.work-live:hover { gap: 0.5rem; }
+.work-live:hover svg { transform: translate(2px, -2px); }
 
 .work-card-cta { height: 100%; min-height: 320px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
   padding: 2.4rem; gap: 1rem; background: linear-gradient(150deg, #0071e3, #0a84ff 60%, #409cff); }
@@ -277,6 +287,9 @@ html[data-lang="es"] .lang-toggle span[data-lang="es"] { background: var(--accen
 
 /* ---------- Testimonials ---------- */
 .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.testimonials-single { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
+.testimonials-single .testimonial-card { padding: 2.4rem 2.2rem; }
+.testimonials-single blockquote { font-size: 1.2rem; line-height: 1.55; }
 .testimonial-card { background: var(--surface); border-radius: var(--radius-lg);
   padding: 1.9rem 1.7rem; display: flex; flex-direction: column; gap: 0.9rem; box-shadow: var(--shadow-sm);
   transition: transform 0.4s var(--ease-out), box-shadow 0.4s; }
