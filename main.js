@@ -144,36 +144,6 @@
     });
   }
 
-  /* ---------- Magnetic buttons ---------- */
-  function initMagnetic() {
-    if (!canHover) return;
-    document.querySelectorAll("[data-magnetic]").forEach(function (el) {
-      var strength = 0.28;
-      el.addEventListener("mousemove", function (e) {
-        var r = el.getBoundingClientRect();
-        var mx = e.clientX - (r.left + r.width / 2);
-        var my = e.clientY - (r.top + r.height / 2);
-        el.style.transform = "translate(" + mx * strength + "px," + my * strength + "px)";
-      });
-      el.addEventListener("mouseleave", function () { el.style.transform = ""; });
-    });
-  }
-
-  /* ---------- Tilt cards ---------- */
-  function initTilt() {
-    if (!canHover) return;
-    document.querySelectorAll("[data-tilt]").forEach(function (el) {
-      var max = 6;
-      el.addEventListener("mousemove", function (e) {
-        var r = el.getBoundingClientRect();
-        var px = (e.clientX - r.left) / r.width - 0.5;
-        var py = (e.clientY - r.top) / r.height - 0.5;
-        el.style.transform = "perspective(900px) rotateY(" + (px * max) + "deg) rotateX(" + (-py * max) + "deg) translateY(-4px)";
-      });
-      el.addEventListener("mouseleave", function () { el.style.transform = ""; });
-    });
-  }
-
   /* ---------- Count up ---------- */
   function initCountUp() {
     var nums = document.querySelectorAll("[data-count-to]");
@@ -270,8 +240,6 @@
     safe(initSmoothScroll, "smoothScroll");
     safe(initReveals, "reveals");
     safe(initMouseGradient, "mouseGradient");
-    safe(initMagnetic, "magnetic");
-    safe(initTilt, "tilt");
     safe(initCountUp, "countUp");
     safe(initFilters, "filters");
     safe(initLightbox, "lightbox");
