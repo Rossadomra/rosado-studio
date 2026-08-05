@@ -352,6 +352,9 @@ html[data-lang="es"] .lang-toggle span[data-lang="es"] { background: var(--accen
 .footer-contact a, .footer-contact span { color: var(--ink-soft); font-size: 1rem; transition: color 0.2s; }
 .footer-contact a:hover { color: var(--accent); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; color: var(--ink-dim); font-size: 0.85rem; padding-top: 1.5rem; border-top: 1px solid var(--line-soft); }
+.footer-legalmade { display: inline-flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+.footer-legalmade a { color: var(--ink-mute); transition: color 0.2s; }
+.footer-legalmade a:hover { color: var(--accent); }
 
 /* ---------- Lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 400; display: none; place-items: center; padding: 5vw;
